@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Wailin Myat 👋
 
-<!--
-**Wailinmyat/wailinmyat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in technology, computer networking, transportation systems, and field operations. I enjoy learning about technical systems, troubleshooting, and sharing useful information and lessons learned.
+
+## Interests
+
+- 🌐 Computer Networking
+- 💻 Technology & IT
+- 🚆 Transit & Transportation Systems
+- 🔧 Field Operations & Troubleshooting
+- 📚 Continuous Learning
+
+## Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/wailin-myat-b93b1b429)
+- 🐦 [X](https://x.com/Wailin_Myat)
+- ✍️ [Medium](https://medium.com/@wailinmyat)
+- 🔗 [Linktree](https://linktr.ee/wailinmyat)
+
+---
+
+Thanks for visiting my profile!
